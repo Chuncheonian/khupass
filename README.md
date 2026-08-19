@@ -1,3 +1,5 @@
+
+
 <img src=".github/app-icon.png" width="200" alt="App icon" align="left"/>
 
 <div>
@@ -77,7 +79,7 @@
 
 ### S3
 
-* Lambda에서 생성된 Pass를 잠시 보관 후, iPhone으로 보내기 위해 AWS S3를 사용하였습니다.
+* Lambda에서 생성된 Pass를 5분간 보관 후, iPhone으로 보내기 위해 AWS S3를 사용하였습니다.
 
 <br/>
 
